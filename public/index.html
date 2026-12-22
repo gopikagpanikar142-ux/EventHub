@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EventHub - Discover Events</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation and Hero Section -->
+    <header>
+        <nav class="navbar">
+            <h1>EventHub</h1>
+
+            <div class="nav-links">
+                <a href="#create">Create Event</a>
+                <a href="#events">Explore Events</a>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h2>Discover Amazing Events</h2>
+
+            <p>Discover. Connect. Experience.</p>
+
+            <a href="#events" class="hero-button">
+                Explore Events
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Create Event Section -->
+        <section class="form-section" id="create">
+
+            <h2>Create an Event</h2>
+
+            <form id="eventForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Event Name"
+                    maxlength="100"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="date"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Event Location"
+                    maxlength="150"
+                    required
+                >
+
+                <textarea
+                    id="description"
+                    placeholder="Event Description"
+                    maxlength="1000"
+                    required
+                ></textarea>
+
+                <button type="submit" id="submitButton">
+                    Create Event
+                </button>
+
+                <button
+                    type="button"
+                    id="cancelEdit"
+                    hidden
+                >
+                    Cancel Editing
+                </button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+
+        <!-- Events Section -->
+        <section class="events-section" id="events">
+
+            <h2>Upcoming Events</h2>
+
+            <!-- Event Count -->
+            <p id="eventCount">0 Events</p>
+
+            <!-- Search and Filters -->
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by event name..."
+                >
+
+                <input
+                    type="text"
+                    id="locationFilter"
+                    placeholder="Filter by location..."
+                >
+
+                <input
+                    type="date"
+                    id="dateFilter"
+                >
+
+                <button
+                    type="button"
+                    id="resetFilters"
+                >
+                    Reset Filters
+                </button>
+
+            </div>
+
+            <!-- Events Display -->
+            <div id="eventsList">
+                <p>Loading events...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 EventHub. All rights reserved.</p>
+
+        <p>Discover. Connect. Experience.</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="/js/script.js"></script>
+
+</body>
+</html>
